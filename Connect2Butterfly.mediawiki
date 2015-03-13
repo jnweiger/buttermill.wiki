@@ -4,7 +4,8 @@
 
 This is a picture of the usbtiny we are using to flash firmware to the butterfly. It works perfectly when PROG_HW = usbtiny is specified in the Makefile. Sometimes there are connection problems which are generally solved either by switching on the battery pack in addition to the usb cable and/or simply disconnecting and reconnecting the usb cable.
 
-[http://buttermill.googlecode.com/hg/images/usbtiny_2010-09-13.jpg]
+
+[https://raw.githubusercontent.com/jnweiger/buttermill/master/images/usbtiny_2010-09-13.jpg]
 
 = Connect using a serial cable =
 
