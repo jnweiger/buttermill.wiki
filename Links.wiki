@@ -1,0 +1,81 @@
+#summary Links to hardware, software and documentation
+
+= Here are some links that might be useful =
+
+This is an attempt to list all of those useful sites which provide hardware, software, advice
+etc, useful for programming the Butterfly.
+
+= Existing Butterfly Logger Project Resources =
+
+  * [http://www.brokentoaster.com/butterflylogger/index.html The Butterfly Logger Project]
+  * [http://www.circuitcellar.com/avr2006/winners/DE/AT3221.htm Butterfly Logger Project at Circuit Cellar]
+  * [http://sourceforge.net/projects/butterflylogger/files/ Firmware and Source for Butterfly Logger at Sourceforge]
+
+= Anemometer Resources = 
+
+  * [http://www.ekopower.nl/ Ekopower.nl also has windspeed dataloggers]
+  * [http://www.inspeed.com/anemometers/pdf/NEW%20BC1200%20%20Instructions%201_08.pdf Vortex Owners Manual]
+  * [http://www.sigmasport.com/en/service_center/produkt_support/bikecomputer/fragen/?jahrgang=2&produkt=29&gruppe=1&sprache=2&typ=bikecomputer Sigma Sport BC1200 Product Page]
+  * [http://www.sigmasport.com/en/allgemein/showdatei/?download=1&name=29_1_Manuel_BC_1200_nat.pdf Sigma Sport BC1200 Operating Instructions]
+  * [http://www.greenspec.co.uk/html/energy/windturbines.html Interesting and useful Greenspec resources with links]
+
+= AVR Butterfly Resources =
+
+  * [http://www.atmel.com/dyn/Products/tools_card.asp?tool_id=3146 AVR Butterfly page @ Atmel.com]
+  * [http://www.atmel.com/dyn/resources/prod_documents/doc4249.pdf AVR Butterfly Quickstart Users Guide]
+  * [http://www.atmel.com/dyn/resources/prod_documents/doc4271.pdf AVR Butterfly Evaluation Kit - User Guide  (User Guide, 42 pages, revision C, updated 04/05)] 
+  * [http://www.siwawi.arubi.uni-kl.de/avr_projects/connect_cabal.html Good graphical overview of the pins on the Butterfly]
+  * [http://www.siwawi.arubi.uni-kl.de/avr_projects/Butterfly_training.pdf Butterfly training]
+  * [http://www.dwelch.com/avr/ Butterfly overview from dwelch.com]
+  * [http://www.smileymicros.com/download/Butterfly%20Alternate%20Pin%20Uses.pdf?&MMN_position=121:121 Butterfly alternate pin use (important!!)]
+
+= ATMega169 Resources =
+
+  * [http://atmel.com/dyn/resources/prod_documents/8018S.pdf ATmega169P(V) Preliminary Summary (25 pages)]
+  * [http://atmel.com/dyn/resources/prod_documents/doc8018.pdf ATmega169P(V) Preliminary (393 pages)]
+  * [http://atmel.com/dyn/products/product_card.asp?part_id=3012 ATmega169 page @ Atmel.com]
+  * [http://www.atmel.com/dyn/resources/prod_documents/doc2529.pdf Logging temperature to LCD using the ATmega169]
+  * [http://www.windmeadow.com/node/19 Interrupt programming on AVR]
+
+= General Information on the AVR Butterfly at Mikrocontroller.net (in German) =
+
+  * [http://www.mikrocontroller.net/articles/AVR_Butterfly General Information]
+  * [http://www.mikrocontroller.net/articles/AVR-GCC-Tutorial AVR GCC Tutorial]
+  * [http://www.mikrocontroller.net/articles/Pulsuhrempf%C3%A4nger_mit_AVR_Butterfly Heartrate Monitor with the AVR Butterfly]
+  * [http://www.google.de/cse?cx=partner-pub-1202612203358489%3Ajaffbdxotov&ie=UTF-8&q=butterfly&sa=Suche Search Results for Butterfly at Mikrocontroller.net]
+
+= Other general AVR Butterfly information =
+
+  * [http://en.wikipedia.org/wiki/AVR_Butterfly AVR Butterfly @ Wikipedia]
+  * [http://www.siwawi.arubi.uni-kl.de/avr_projects/ List of AVR Butterfly based projects]
+  * [http://kd1jv.qrpradio.com/page4.html Some HAM Radio related AVR Butterfly projects]
+  * [http://bluebat.dnsalias.org/howto/butterfly/ AVR Butterfly FAQ for Linux]
+  * [https://www.mainframe.cx/~ckuethe/avr-c-tutorial/ Tutorial for programming the Mega168]
+  * [http://www.engbedded.com/fusecalc Very useful tool for configuring fuses in Atmel microcontrollers]
+
+= Resources for connecting SD card using FAT =
+
+  * [http://frank.circleofcurrent.com/cache/fat_sd.htm http://frank.circleofcurrent.com/cache/fat_sd.htm]
+  * [http://www.uelectronics.info/fat16-fat32-driver-atmel-avr http://www.uelectronics.info/fat16-fat32-driver-atmel-avr]
+  * [http://elm-chan.org/fsw/ff/00index_e.html http://elm-chan.org/fsw/ff/00index_e.html]
+  * [http://www.dharmanitech.com/2009/01/sd-card-interfacing-with-atmega8-fat32.html http://www.dharmanitech.com/2009/01/sd-card-interfacing-with-atmega8-fat32.html]
+  * [http://www.mikrocontroller.net/articles/MMC/SD_Bootloader_f%C3%BCr_AT_Mega http://www.mikrocontroller.net/articles/MMC/SD_Bootloader_f%C3%BCr_AT_Mega]
+  * [http://www.avrfreaks.net/index.php?name=PNphpBB2&file=viewtopic&t=46495 Tutorial (high level) on connecting SD card to AVR butterfly]
+  * [http://www.ulrichradig.de/home/index.php/avr/mmc-sd Ulrich Radig's SD/MMC page]
+  * [http://www.sparkfun.com/commerce/tutorial_info.php?tutorials_id=65 Precautions for connecting 3.3V (e.g. SD Card) SPI device to 5V microcontroller]
+  * [http://www.avrfreaks.net/index.php?name=PNphpBB2&file=printview&t=34595&start=0 avrfreaks forum entry on bootloader that checks SD card for newer firmware]
+  * [http://www.roland-riegel.de/sd-reader/index.html Roland Riegel's SD card reader/writer]
+  * [http://www.mikrocontroller.net/topic/56818 Bootloader (<2KB) that can load firmware updates from SD/MMC card)]
+  * [http://www.mikrocontroller.net/articles/AVR_FAT32 AVR and FAT32]
+  * [http://www.holger-klabunde.de/avr/avrboard.htm#FullFAT FAT16/32 in 1KB?]
+
+= Some companies with commercial wind speed measurement devices =
+
+  * [http://speedofthewind.com/ http://www.speedofthewind.com]
+  * [http://www.inspeed.com/ Vortex Wind Speed Measurement]
+  * [http://www.windlogger.co.uk/index.php?option=com_content&view=article&id=77&Itemid=91 Windlogger.co.uk]
+
+= Generation of power from wind resources =
+
+  * [http://arrow.dit.ie/engmas/28/ Asim Mumtaz Thesis]
+  * [http://www.kidwind.org/PDFs/LESSON_localwinddata.pdf Simple lesson about windspeed and power]

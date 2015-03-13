@@ -1,0 +1,22 @@
+#summary How we measure windspeed
+
+= Measuring the wind speed using the BC1200 and DC2 setup =
+
+Looking at the data which is available at [http://inspeed.com/help.asp] we can see that for the DC2 Rotor we should set the
+BC1200 wheelsize constant to 1144mm (plausible, as when using a racing wheel with diameter (d) 700mm, the wheelsize constant is
+2114 which is roughly pi.d). Thus, per revolution, the 'distance' traveled is 1.144m. Thus, using the revolutions per second (rps),
+we can determine that the speed of the wind in m/s is 1.144*rps.
+
+= What is the minimum plausible revolution interval? =
+
+When eliminating jitter while measuring the frequency of the pulses sent by the anemometer, it is useful to know what the smallest
+possible plausible interval is - i.e. what is the shortest possible time that the magnet needs to perform a single revolution.
+To figure this out, we researched the highest recorded wind speed. The highest gust registered was 408km/h 
+[http://en.wikipedia.org/wiki/Wind_speed during Cyclone Olivia on 10th April 1996]. In Ireland, the highest wind speed was 185km/h
+registered during the [http://en.wikipedia.org/wiki/Night_of_the_Big_Wind "Night of the Big Wind"] on the night of January 6th/7th
+1839. Taking a realistic value somewhere between these values, we set the theoretical maximum wind speed to 300km/h - it is very
+unlikely that a commodity anemometer would survive such a storm anyway...
+
+Thus, the maximum possible wind speed is 300km/h, or 83.33m/s. This means that in 1 seconds, we would need to travel 83.33m. With
+a circumference (wheelsize) of 1.144m, this would mean that our anemometer would have to revolve 72.84 times. This means that, at
+300km/h, we would be registering one pulse every  0.0137 seconds, or every 13.7 milliseconds.

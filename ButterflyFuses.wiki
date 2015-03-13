@@ -1,0 +1,15 @@
+#summary How fuses are set on the Butterfly for the buttermill project
+
+= Brown Out =
+
+BODLEVEL fuse coding for the ATmega169P is described at pages 296 and 332 of the big handbook (see the Links page). By default, the Butterfly does not have brown out activated. Apparently, using the brown out functions cause the Butterfly to require more power even in the deep sleep states. As this isn't too much of a problem for us - and because we've already seen the SD card do funny things when the voltage was low, it seemed like a good idea to set BODLEVEL 101 (2.5V/2.7V/2.9V). This would mean that the device could power off if the on board voltage falls below 2.9. We'd hope that power off would actually occur at maximum 2.7V as the SD card should work reliably as low as 2.7V (according to the SD specification anyway).
+
+Setting the BODLEVEL fuse to 101 was quite easy using avrdude (the utility at [http://www.engbedded.com/fusecalc] helped quite a lot, as did reading the manual:
+
+{{{ avrdude -c usbtiny -P /dev/ttyUSB -p m169 -U efuse:w:0xfb:m }}}
+did it for me.
+
+
+= Watchdog =
+
+Coming soon...

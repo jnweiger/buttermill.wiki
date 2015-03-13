@@ -1,0 +1,13 @@
+#summary Calculating the cost of the project
+
+= Initial hardware acquisition =
+
+  * The Atmel Butterfly Evaluation Board (€20.25 plus shipping from elpro.org as of 2010-02-27)
+  * Assortment of pins, contacts etc (approx €10.00 or you have them anyway)
+  * Soldering equipment - wires, soldering wire, resin, etc (€15.00 - €1500.00 - you choose!)
+  * 4 3400pF ceramic capacitors (anywhere between €1.00 and €3.00)
+  * 4 screw down contacts (to hold wires from Reed switch) (anywhere between €1.00 and €4.00)
+  * Battery holder for 3 AA batteries (€1.00 - €3.00)
+  * ISP programmer to connect PC and Butterfly (€3.00 components or €15.00 - €30.00 built)
+  * USB to serial cable for UART connection (recycle an old PC cable or use a mobile phone cable)
+
